@@ -89,6 +89,51 @@
       "title": "Shannon (KeygraphHQ/shannon) open-source AI pentester → apps/shannon-pentest-replay/",
       "url": "https://x.com/liambraus/status/2117656550949175659",
       "date": "2026-11-04"
+    },
+    {
+      "id": "2122602488003989976",
+      "title": "Univer (dream-num/univer) open-source Office / spreadsheet SDK",
+      "url": "https://x.com/ReignSwords/status/2122602488003989976",
+      "date": "2026-11-17",
+      "proposed_on": "2026-11-23",
+      "repo": "https://github.com/dream-num/univer",
+      "source_note": "Trending-source proposal on 2026-11-23 (PRs opened that day). Exact Adam bookmark id was not found in transcripts; this is a substantive explainer from the mid-November GitHub Trending window."
+    },
+    {
+      "id": "2120951334665150885",
+      "title": "A2UI 1.0 (a2ui-project/a2ui) agent-generated UI protocol",
+      "url": "https://x.com/ataiiam/status/2120951334665150885",
+      "date": "2026-11-12",
+      "proposed_on": "2026-11-23",
+      "repo": "https://github.com/a2ui-project/a2ui",
+      "source_note": "Trending-source proposal on 2026-11-23. Canonical A2UI 1.0 launch-adjacent post (CopilotKit / Google release day). Exact Adam bookmark id was not found in transcripts."
+    },
+    {
+      "id": "2120950020249895314",
+      "title": "Vercel UI SDK (vercel-labs/ui) agent-first UI behaviors",
+      "url": "https://x.com/vercel/status/2120950020249895314",
+      "date": "2026-11-12",
+      "proposed_on": "2026-11-23",
+      "repo": "https://github.com/vercel-labs/ui",
+      "source_note": "Trending-source proposal on 2026-11-23. Official Vercel Labs launch post. Exact Adam bookmark id was not found in transcripts."
+    },
+    {
+      "id": "2114830743352316204",
+      "title": "phoria2 (kevinroast/phoria2) dependency-free WebGL 2 library",
+      "url": "https://x.com/kevinroast/status/2114830743352316204",
+      "date": "2026-10-26",
+      "proposed_on": "2026-11-23",
+      "repo": "https://github.com/kevinroast/phoria2",
+      "source_note": "Trending-source proposal on 2026-11-23. Author announcement with GitHub link. Exact Adam bookmark id was not found in transcripts."
+    },
+    {
+      "id": "2097656442367205573",
+      "title": "HyperFrames (heygen-com/hyperframes) HTML-to-video framework for agents",
+      "url": "https://x.com/gittrend_io/status/2097656442367205573",
+      "date": "2026-09-09",
+      "proposed_on": "2026-11-23",
+      "repo": "https://github.com/heygen-com/hyperframes",
+      "source_note": "Proposed 2026-11-23 as apps/hyperframes-player/; Adam skipped the build, not marked tried. Exact Adam bookmark id was not found in transcripts; this is a public pre-proposal mention of the official repo."
     }
   ],
   "skipped": [
@@ -100,5 +145,707 @@
       "reason": "approval dismissed"
     }
   ],
-  "built": []
+  "built": [],
+  "reviewed": [
+    {
+      "id": "2128913916323324321",
+      "title": "HOLY F*CK... an ex-SpaceXSI guy turned their own Grok Bot docs into 10 patterns to reverse engineer any app",
+      "url": "https://x.com/monokern/status/2128913916323324321",
+      "date": "2026-12-04",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2128882018692026426",
+      "title": "SpaceX engineer Lauren Tan just shared the 10 exact prompts she uses to build with Grok Bot...",
+      "url": "https://x.com/Av1dlive/status/2128882018692026426",
+      "date": "2026-12-04",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2128035720774423015",
+      "title": "The best account on Earth to learn AI tips & tricks: https://t.co/NtZTDPyTUh",
+      "url": "https://x.com/oliviscusAI/status/2128035720774423015",
+      "date": "2026-12-02",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2127457069225980137",
+      "title": "the most underrated Grok account on X right now: https://t.co/PwId22uww2",
+      "url": "https://x.com/humzaakhalid/status/2127457069225980137",
+      "date": "2026-11-30",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2127501267304141276",
+      "title": "If you're aiming to get Clauded (which you should!) you should follow @adocomplete if you're not already following him! ",
+      "url": "https://x.com/Lucasdickey/status/2127501267304141276",
+      "date": "2026-11-30",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2127426283923800109",
+      "title": "10 businesses grokbot can run for you + full setup prompts https://t.co/ZxoEhlWvTY",
+      "url": "https://x.com/everestchris6/status/2127426283923800109",
+      "date": "2026-11-30",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2127583015454859750",
+      "title": "If you want to get people truly addicted to your content, this is the only framework you should use.",
+      "url": "https://x.com/kanekallaway/status/2127583015454859750",
+      "date": "2026-12-01",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2127028565783036048",
+      "title": "SpaceXAI on how to get the most out of Grok Bot. https://t.co/xMoJ2VUqMe",
+      "url": "https://x.com/alex_prompter/status/2127028565783036048",
+      "date": "2026-11-29",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2127094045239566601",
+      "title": "https://t.co/Ihwc16LKDj",
+      "url": "https://x.com/tuanle/status/2127094045239566601",
+      "date": "2026-11-29",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2124538893991125010",
+      "title": "https://t.co/DtALSVMkfX",
+      "url": "https://x.com/Voiddotrent/status/2124538893991125010",
+      "date": "2026-11-22",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2126665333658251499",
+      "title": "No guru sheight. Bookmark and share this. https://t.co/OdUUAu8UdC",
+      "url": "https://x.com/KyleAM15/status/2126665333658251499",
+      "date": "2026-11-28",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2126352203266863427",
+      "title": "Grok Bot lets you work with the greatest minds in history",
+      "url": "https://x.com/liam_fallen/status/2126352203266863427",
+      "date": "2026-11-27",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2127093995004457052",
+      "title": "My Open-Source AI list:",
+      "url": "https://x.com/FrankYouChill/status/2127093995004457052",
+      "date": "2026-11-29",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2127233655668134135",
+      "title": "list of 15 best AI researchers on X:",
+      "url": "https://x.com/ai_explorer25/status/2127233655668134135",
+      "date": "2026-11-30",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2127064087393636596",
+      "title": "i'm begging you to f*cking stop using T3 Code until you paste this post into it",
+      "url": "https://x.com/0xCodez/status/2127064087393636596",
+      "date": "2026-11-29",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2126663946086080914",
+      "title": "fu*ck prompt engineering",
+      "url": "https://x.com/Voxyz_ai/status/2126663946086080914",
+      "date": "2026-11-28",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2125996695171273186",
+      "title": "f*ck, Google just released a 17-page PDF on building agent swarms with Gemini 4 Neon and its pure gold",
+      "url": "https://x.com/0xMovez/status/2125996695171273186",
+      "date": "2026-11-26",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2125914305816400252",
+      "title": "IF YOU'RE LEADING AI TRANSFORMATION AND YOU DON'T FOLLOW THIS ACCOUNT, I DON'T KNOW WHAT TO TELL YOU. https://t.co/GNuOw",
+      "url": "https://x.com/alex_prompter/status/2125914305816400252",
+      "date": "2026-11-26",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2125522039016669349",
+      "title": "网站已开源，欢迎大家二创、复制、改成自己的，没有任何限制",
+      "url": "https://x.com/dashiAIxz/status/2125522039016669349",
+      "date": "2026-11-25",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2125542955993932086",
+      "title": "this account shares useful open source projects: https://t.co/cgy2X30lD6",
+      "url": "https://x.com/alex_prompter/status/2125542955993932086",
+      "date": "2026-11-25",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2124586834072330269",
+      "title": "T3 Code is the MOST underrated AI dev tool right now",
+      "url": "https://x.com/0xCodez/status/2124586834072330269",
+      "date": "2026-11-22",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2124286939734143046",
+      "title": "If you're building agents and you're not following accounts like this you're not serious. https://t.co/r8dx4XvuKh",
+      "url": "https://x.com/vasuman/status/2124286939734143046",
+      "date": "2026-11-21",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2124177042778321182",
+      "title": "Anthropic quietly put 91 REAL Claude notebooks on GitHub and almost NOBODY talks about them",
+      "url": "https://x.com/mentalium_/status/2124177042778321182",
+      "date": "2026-11-21",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2123318315343098252",
+      "title": "Most people think building an agent means writing code, but this one comes down to four folders and a few pasted prompts",
+      "url": "https://x.com/claudeskills101/status/2123318315343098252",
+      "date": "2026-11-19",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2124018449097863645",
+      "title": "the most underrated Claude account on this app: https://t.co/jEUc0RYjnc",
+      "url": "https://x.com/alex_prompter/status/2124018449097863645",
+      "date": "2026-11-21",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2123720008639578585",
+      "title": "someone fed minimax h3 almost 1000 adult videos and squeezed it into 0.62gb 😳",
+      "url": "https://x.com/alizeh_ai/status/2123720008639578585",
+      "date": "2026-11-20",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2123494425431359768",
+      "title": "I asked Gemini 4 Neon to create 100 HTML files.",
+      "url": "https://x.com/MiaAI_lab/status/2123494425431359768",
+      "date": "2026-11-19",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2123133007208812915",
+      "title": "this is f*cking insane... Anthropic just dropped 532 Claude plugins for free. Stripe, Shopify, Canva, BlackRock and HubS",
+      "url": "https://x.com/mika_systems/status/2123133007208812915",
+      "date": "2026-11-18",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2123158943962960076",
+      "title": "we might be facing one of the bests Twitter accounts in history related to AI, I haven’t seen a bad tweet from this acco",
+      "url": "https://x.com/deanwperkins/status/2123158943962960076",
+      "date": "2026-11-18",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2120227647196467262",
+      "title": "I can't believe so few of you follow Melvin... He's the VP of post training here in Google DeepMind. ",
+      "url": "https://x.com/LyalinDotCom/status/2120227647196467262",
+      "date": "2026-11-10",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2120206786519044336",
+      "title": "How to survive AI mass replacement (& escape wage slavery)",
+      "url": "https://x.com/MindBranches/status/2120206786519044336",
+      "date": "2026-11-10",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2119754456178852067",
+      "title": "Holy sh*t, Opus 5.5 just made $500 effects free",
+      "url": "https://x.com/m4lkxx/status/2119754456178852067",
+      "date": "2026-11-09",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2119919025358577737",
+      "title": "Anthropic just released the official Fable 5.2 prompting playbook",
+      "url": "https://x.com/beamnxw/status/2119919025358577737",
+      "date": "2026-11-09",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2119806541821776215",
+      "title": "Your agent can spend all night repeating the same mistake",
+      "url": "https://x.com/beamnxw/status/2119806541821776215",
+      "date": "2026-11-09",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2119860140299997352",
+      "title": "this is f*cking crazy",
+      "url": "https://x.com/0xMovez/status/2119860140299997352",
+      "date": "2026-11-09",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2118833278576984286",
+      "title": "Ten million people have watched a psychiatrist accidentally destroy the entire antidepressant industry.",
+      "url": "https://x.com/lumenxbt/status/2118833278576984286",
+      "date": "2026-11-06",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2118621623674634710",
+      "title": "this account shares useful Claude tips https://t.co/Iq6fhkljJN",
+      "url": "https://x.com/alex_prompter/status/2118621623674634710",
+      "date": "2026-11-06",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2118724335905148990",
+      "title": "HOLY F*CK, IF YOU’RE A WEB DESIGNER IN 2026, THIS MIGHT BE YOUR LAST CHANCE TO STAY RELEVANT IN 2027.",
+      "url": "https://x.com/thegreatest_sv/status/2118724335905148990",
+      "date": "2026-11-06",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2117600493224767949",
+      "title": "No way someone could cook UI so good https://t.co/ugSCzVgTEl",
+      "url": "https://x.com/alaymanguy/status/2117600493224767949",
+      "date": "2026-11-03",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2117677585778037105",
+      "title": "An open-source AI agent just shipped a desktop app that's 5 MB.",
+      "url": "https://x.com/HuggingModels/status/2117677585778037105",
+      "date": "2026-11-03",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2117589877663351257",
+      "title": "Trending repository of the day 📈",
+      "url": "https://x.com/trending_repos/status/2117589877663351257",
+      "date": "2026-11-03",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2117818123294302333",
+      "title": "Critical thinking when agents do the work",
+      "url": "https://x.com/MindBranches/status/2117818123294302333",
+      "date": "2026-11-04",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2117656550949175659",
+      "title": "ESTO ES JODIDAMENTE INCREÍBLE",
+      "url": "https://x.com/liambraus/status/2117656550949175659",
+      "date": "2026-11-03",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2117725611812675673",
+      "title": "This is f*cking wild.",
+      "url": "https://x.com/0xWroomie/status/2117725611812675673",
+      "date": "2026-11-03",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2117661897571058002",
+      "title": "A surprisingly practical AI project: build your own local smart security system",
+      "url": "https://x.com/RoundtableSpace/status/2117661897571058002",
+      "date": "2026-11-03",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2117678349828976746",
+      "title": "Introducing terminal-mac.",
+      "url": "https://x.com/kirtandopamine/status/2117678349828976746",
+      "date": "2026-11-03",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2117698325243920712",
+      "title": "the NSA put its own hacking tool on GitHub and most people still haven't opened it",
+      "url": "https://x.com/Beaver_0x/status/2117698325243920712",
+      "date": "2026-11-03",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2117663860022997497",
+      "title": "8 free GitHub repos that take your AI off Big Tech's servers.",
+      "url": "https://x.com/alex_verem/status/2117663860022997497",
+      "date": "2026-11-03",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2117699702883811653",
+      "title": "this paper is a f*cking goldmine for going viral on X...",
+      "url": "https://x.com/beamnxw/status/2117699702883811653",
+      "date": "2026-11-03",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2117343299421843761",
+      "title": "I built Spotify Wrapped for AI visibility",
+      "url": "https://x.com/speedrunjaen/status/2117343299421843761",
+      "date": "2026-11-02",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2117307611338997846",
+      "title": "For AGI to benefit all of humanity, it should help people with the everyday tasks that matter most to them. So we built ",
+      "url": "https://x.com/OpenAI/status/2117307611338997846",
+      "date": "2026-11-02",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2117702041724162100",
+      "title": "BREAKING: I asked Claude Code to turn my WiFi router into a radar. It worked.",
+      "url": "https://x.com/0xKenny1st/status/2117702041724162100",
+      "date": "2026-11-03",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2117102017990795278",
+      "title": "以后任何 AI Agent，都能自己操作电脑了！",
+      "url": "https://x.com/AndyL5cc/status/2117102017990795278",
+      "date": "2026-11-02",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2117243034693714299",
+      "title": "🚨ESTO ES LO MÁS CERCA QUE ESTÁS DE TENER UNA IMPRESORA DE DINERO (Y ES COMPLETAMENTE GRATIS)",
+      "url": "https://x.com/arceyul/status/2117243034693714299",
+      "date": "2026-11-02",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2117225288841265288",
+      "title": "PASTE THIS INTO CLAUDE OPUS 5.5 TONIGHT, IT WILL CHANGE HOW YOU BUILD FOREVER",
+      "url": "https://x.com/marfinxx/status/2117225288841265288",
+      "date": "2026-11-02",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2117297181505851888",
+      "title": "This is the biggest project of my life.",
+      "url": "https://x.com/cleeeeeeeeement/status/2117297181505851888",
+      "date": "2026-11-02",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2117143594603536696",
+      "title": "DeepSeek 刚刚开源的新项目dsh-superagen，",
+      "url": "https://x.com/AYi_AInotes/status/2117143594603536696",
+      "date": "2026-11-02",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2117127095038218733",
+      "title": "Deepseek just revealed every AI agent secret",
+      "url": "https://x.com/AlexFinn/status/2117127095038218733",
+      "date": "2026-11-02",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2090814619275436444",
+      "title": "A prompt goes in. A skeleton comes out, IK-ready.",
+      "url": "https://x.com/Atlas3DAI/status/2090814619275436444",
+      "date": "2026-08-21",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2115507005704314963",
+      "title": "ANOTHER UNCENSORED AI COMPANION FOR 18+ CONTENT",
+      "url": "https://x.com/rexsooo/status/2115507005704314963",
+      "date": "2026-10-28",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2115489309419520497",
+      "title": "THIS FREE MODEL SHOULD BE ILLEGAL. YOUR GPU WAS NOT MADE FOR THIS 😳",
+      "url": "https://x.com/Nyxelarm/status/2115489309419520497",
+      "date": "2026-10-28",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2115231395274461654",
+      "title": "Ten million people have watched a TED speaker accidentally destroy the entire time management industry.",
+      "url": "https://x.com/lumenxbt/status/2115231395274461654",
+      "date": "2026-10-27",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2066635993844003197",
+      "title": "SOMEONE JUST DESTROYED THE REAL ESTATE SECTOR AND NO ONE IS TALKING ABOUT IT",
+      "url": "https://x.com/DAIEvolutionHub/status/2066635993844003197",
+      "date": "2026-06-15",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2095144365081362434",
+      "title": "it's why the actual skill ceiling for AI video is way higher than people assume",
+      "url": "https://x.com/rewind02/status/2095144365081362434",
+      "date": "2026-09-02",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2061422915510305194",
+      "title": "DRONE VIDEOGRAPHERS CHARGE $10K FOR THIS SHOT. HE PULLS IT FROM GOOGLE EARTH AND A PROMPT",
+      "url": "https://x.com/undefinedKi/status/2061422915510305194",
+      "date": "2026-06-01",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2056686555083706690",
+      "title": "GREG ISENBERG JUST INTERVIEWED A SOLO FOUNDER WHO MAKES $1,000,000 A YEAR BUILDING AI AGENTS FOR REAL ESTATE AGENTS",
+      "url": "https://x.com/starmexxx/status/2056686555083706690",
+      "date": "2026-05-19",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2063197227946762626",
+      "title": "this guy is making money in real estate using AI",
+      "url": "https://x.com/rewind02/status/2063197227946762626",
+      "date": "2026-06-06",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2115210162516422809",
+      "title": "F*CK WAKING OPUS FOR EVERY TINY DECISION",
+      "url": "https://x.com/Grirku/status/2115210162516422809",
+      "date": "2026-10-27",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2115455685664096730",
+      "title": "THIS IS F*CKING INSANE",
+      "url": "https://x.com/thedelost/status/2115455685664096730",
+      "date": "2026-10-28",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2115453748042461664",
+      "title": "this is getting f*cking dangerous...",
+      "url": "https://x.com/ch3nweiii/status/2115453748042461664",
+      "date": "2026-10-28",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2115196021504352495",
+      "title": "Claude Code just found 1,847 photos i deleted. they’re still on my iPhone. some go back to 2021.",
+      "url": "https://x.com/andreysuperior/status/2115196021504352495",
+      "date": "2026-10-27",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2098845594093789209",
+      "title": "Starting today you can replicate any video from TikTok and make it your own on https://t.co/CFAg7ozq3b.",
+      "url": "https://x.com/karolzdeb/status/2098845594093789209",
+      "date": "2026-09-12",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2115426192354426930",
+      "title": "opus 5.5 turns one prompt into pro motion design",
+      "url": "https://x.com/cryptowluha/status/2115426192354426930",
+      "date": "2026-10-28",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2115467413953056921",
+      "title": "STOP WASTING HOURS TRYING TO LEARN REA.",
+      "url": "https://x.com/cabbitar/status/2115467413953056921",
+      "date": "2026-10-28",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2114421207252480123",
+      "title": "if you're deep in the trenches of AI implementation, this is the guy you need to be following https://t.co/nuRphkXU0b",
+      "url": "https://x.com/alex_prompter/status/2114421207252480123",
+      "date": "2026-10-25",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2114333487121785146",
+      "title": "🚨 GPT-6.1 Terra",
+      "url": "https://x.com/chetaslua/status/2114333487121785146",
+      "date": "2026-10-25",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2113733817596834151",
+      "title": "STOP WASTING HOURS TRYING TO LEARN REA.",
+      "url": "https://x.com/sammy_capital/status/2113733817596834151",
+      "date": "2026-10-23",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2113379716975538332",
+      "title": "Anthropic just dropped a 15-page PDF on building your own Claude Duet - 8 layers to an agent that works while you sleep ",
+      "url": "https://x.com/choopyplug1/status/2113379716975538332",
+      "date": "2026-10-22",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2113531130377064799",
+      "title": "@dingyi https://t.co/e8FiyJdBV5 這個更成熟一點，而且還能接入Infuse Jellyfin 等等",
+      "url": "https://x.com/baksili_/status/2113531130377064799",
+      "date": "2026-10-23",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2113435255717965941",
+      "title": "卧槽本周最牛逼的项目无疑了。⚠️NSFW⚠️",
+      "url": "https://x.com/dingyi/status/2113435255717965941",
+      "date": "2026-10-23",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2113373577915613452",
+      "title": "Chris is one of the side hustle online money GOATs",
+      "url": "https://x.com/jakecastilloooo/status/2113373577915613452",
+      "date": "2026-10-22",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2113385032148787272",
+      "title": "these 2 github repos are the most POWERFUL combo I've ever seen for a trading setup",
+      "url": "https://x.com/carm1nee/status/2113385032148787272",
+      "date": "2026-10-22",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2113374995229339931",
+      "title": "Used 24GB card zeroed THE $700 AI tab.",
+      "url": "https://x.com/birmeya/status/2113374995229339931",
+      "date": "2026-10-22",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2113413804860244474",
+      "title": "AI動画が『映画っぽく』ならないのは、映画の手法を指定していないから。",
+      "url": "https://x.com/okapi_fukugyo/status/2113413804860244474",
+      "date": "2026-10-22",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2113275303808160226",
+      "title": "Opus 5.5 + Blender + Remotion = your own character animation studio that you can use to earn $$$",
+      "url": "https://x.com/beamnxw/status/2113275303808160226",
+      "date": "2026-10-22",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2113423711273701439",
+      "title": "the most useful prompt for ‘Black October’ https://t.co/Vk2B0BEqxg",
+      "url": "https://x.com/alex_prompter/status/2113423711273701439",
+      "date": "2026-10-23",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2112885588462276789",
+      "title": "WTF, THIS IS PURE GOLD AND IT SHOULDN’T BE FREE.",
+      "url": "https://x.com/ScottyBeamIO/status/2112885588462276789",
+      "date": "2026-10-21",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2111778402264822052",
+      "title": "holy sh*t, someone just mapped 600 motion design ideas for Opus 5.5 you can steal for your motion design studio",
+      "url": "https://x.com/beamnxw/status/2111778402264822052",
+      "date": "2026-10-18",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2111892677289513458",
+      "title": "this is pure f*cking treasure",
+      "url": "https://x.com/beamnxw/status/2111892677289513458",
+      "date": "2026-10-18",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2111618614444892331",
+      "title": "Cinetic v1.1 is here!",
+      "url": "https://x.com/LexnLin/status/2111618614444892331",
+      "date": "2026-10-18",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2111502499048026232",
+      "title": "Give Opus 5.5 𝗮 𝗰𝗹𝗶𝗰𝗸𝗮𝗯𝗹𝗲 𝗺𝗼𝘁𝗶𝗼𝗻 𝗱𝗶𝗰𝘁𝗶𝗼𝗻𝗮𝗿𝘆: 𝟭𝟮𝟬 𝗺𝗼𝘃𝗶𝗻𝗴 𝘀𝗮𝗺𝗽𝗹𝗲𝘀, each labelled with its name and a ready-made prompt. Cl",
+      "url": "https://x.com/Voxyz_ai/status/2111502499048026232",
+      "date": "2026-10-17",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2111888466829303973",
+      "title": "this is pure f*cking treasure",
+      "url": "https://x.com/N01ennn/status/2111888466829303973",
+      "date": "2026-10-18",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2111810607578308764",
+      "title": "F*ck YES... I made a prompt that stops Claude from making things up while it reverse-engineers a binary",
+      "url": "https://x.com/kaijucode/status/2111810607578308764",
+      "date": "2026-10-18",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2111862865560998135",
+      "title": "The Top AI Papers of the Week (October 12 - 18):",
+      "url": "https://x.com/dair_ai/status/2111862865560998135",
+      "date": "2026-10-18",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2111759900317520294",
+      "title": "here’s how to turn any movement video into a 3d animation with claude opus 5.5 + blender mcp...",
+      "url": "https://x.com/rewind02/status/2111759900317520294",
+      "date": "2026-10-18",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2111835439917412414",
+      "title": "Nobody hands you this list with Claude.",
+      "url": "https://x.com/charliejhills/status/2111835439917412414",
+      "date": "2026-10-18",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2111861112052355242",
+      "title": "FREE WEBSITES THAT WILL MAKE YOUR DESIGNS LOOK EXPENSIVE, BOOKMARK THE LIST AND GO GET INSPIRED.",
+      "url": "https://x.com/RoundtableSpace/status/2111861112052355242",
+      "date": "2026-10-18",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2111800756273553808",
+      "title": "This is f*cking gold..",
+      "url": "https://x.com/slash1sol/status/2111800756273553808",
+      "date": "2026-10-18",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2111774136318222736",
+      "title": "Anthropic designer released Opus 5.5 3D websites harness, that turns Claude into a premier 3D web studio.",
+      "url": "https://x.com/sopersone/status/2111774136318222736",
+      "date": "2026-10-18",
+      "reviewed_on": "2026-12-05"
+    },
+    {
+      "id": "2111483633513140282",
+      "title": "Claude code finally listens.",
+      "url": "https://x.com/humzaakhalid/status/2111483633513140282",
+      "date": "2026-10-17",
+      "reviewed_on": "2026-12-05"
+    }
+  ]
 }
