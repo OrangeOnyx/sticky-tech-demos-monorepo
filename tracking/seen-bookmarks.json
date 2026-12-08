@@ -134,6 +134,14 @@
       "proposed_on": "2026-11-23",
       "repo": "https://github.com/heygen-com/hyperframes",
       "source_note": "Proposed 2026-11-23 as apps/hyperframes-player/; Adam skipped the build, not marked tried. Exact Adam bookmark id was not found in transcripts; this is a public pre-proposal mention of the official repo."
+    },
+    {
+      "id": "2107468552349548740",
+      "title": "Shaders (shader-effects-inc/shaders) WebGPU effect components",
+      "url": "https://x.com/marchantweb/status/2107468552349548740",
+      "proposed_on": "2026-12-08",
+      "repo": "https://github.com/shader-effects-inc/shaders",
+      "source_note": "Top-25 rank 14 re-proposal; proposed slug apps/shaders-hero-lab/."
     }
   ],
   "skipped": [
@@ -853,6 +861,13 @@
       "url": "https://x.com/tuanle/status/2129259551019118747",
       "date": "2026-12-05",
       "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "2129854214184878346",
+      "title": "\"the goat of organic marketing has spoken\" — marketing quote post, not a library",
+      "url": "https://x.com/alex_prompter/status/2129854214184878346",
+      "date": "2026-12-07",
+      "reviewed_on": "2026-12-08"
     }
   ]
 }
