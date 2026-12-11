@@ -142,6 +142,14 @@
       "proposed_on": "2026-12-08",
       "repo": "https://github.com/shader-effects-inc/shaders",
       "source_note": "Top-25 rank 14 re-proposal; proposed slug apps/shaders-hero-lab/."
+    },
+    {
+      "id": "",
+      "title": "AG-UI (ag-ui-protocol/ag-ui) agent–user event protocol",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "proposed_on": "2026-12-11",
+      "repo": "https://github.com/ag-ui-protocol/ag-ui",
+      "source_note": "Top-25 rank 22 re-proposal; buzz: https://x.com/i/status/2130737429447680052 (OpenAI Agents SDK now AG-UI compatible, 2026-12-09). Proposed slug apps/ag-ui-event-stream/."
     }
   ],
   "skipped": [
@@ -868,6 +876,13 @@
       "url": "https://x.com/alex_prompter/status/2129854214184878346",
       "date": "2026-12-07",
       "reviewed_on": "2026-12-08"
+    },
+    {
+      "id": "2131164015325786253",
+      "title": "theoardley Claude 'AI history Shorts' skill pack — prompt/lead-magnet, not a library",
+      "url": "https://x.com/theoardley/status/2131164015325786253",
+      "date": "2026-12-10",
+      "reviewed_on": "2026-12-11"
     }
   ]
 }
