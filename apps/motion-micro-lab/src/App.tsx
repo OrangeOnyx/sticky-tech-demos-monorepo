@@ -29,20 +29,20 @@ export default function App() {
             onSpringChange={setSpring}
             onReducedMotionChange={setReducedMotion}
           />
-        </div>
 
-        <main className="mx-auto grid max-w-6xl gap-8 px-4 py-6">
-          <p className="max-w-2xl text-sm text-muted-foreground">
-            {PROPERTY.desk}. Tune the spring, then try each interaction. Sample
-            tenants, leases, and figures are invented.
-          </p>
-          <MetricCards spring={spring} />
-          <SegmentedTabs spring={spring} />
-          <TenantReflow spring={spring} />
-          <TenantExpand spring={spring} />
-          <LeasingKanban spring={spring} />
-          <ToastStack spring={spring} />
-        </main>
+          <main className="mx-auto grid max-w-6xl gap-8 py-6">
+            <p className="max-w-2xl text-sm text-muted-foreground">
+              {PROPERTY.desk}. Tune the spring, then try each interaction. Sample
+              tenants, leases, and figures are invented.
+            </p>
+            <MetricCards spring={spring} />
+            <SegmentedTabs spring={spring} />
+            <TenantReflow spring={spring} />
+            <TenantExpand spring={spring} />
+            <LeasingKanban spring={spring} />
+            <ToastStack spring={spring} />
+          </main>
+        </div>
       </div>
     </MotionConfig>
   )

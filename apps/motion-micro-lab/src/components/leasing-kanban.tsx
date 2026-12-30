@@ -54,7 +54,7 @@ export function LeasingKanban({ spring }: { spring: SpringSettings }) {
                     data-testid={`kanban-card-${card.id}`}
                     data-kanban-card={card.id}
                     style={{ zIndex: draggingId === card.id ? 20 : 1 }}
-                    className="cursor-grab rounded-lg bg-card p-3 shadow-sm ring-1 ring-foreground/10 active:cursor-grabbing"
+                    className="cursor-grab touch-none rounded-lg bg-card p-3 shadow-sm ring-1 ring-foreground/10 active:cursor-grabbing"
                     whileHover={{ y: -2 }}
                     whileTap={{ scale: 0.98 }}
                     whileDrag={{ scale: 1.04, zIndex: 20 }}
